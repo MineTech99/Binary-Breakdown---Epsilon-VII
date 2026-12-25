@@ -1,0 +1,18 @@
+[
+  {
+    "key": "f5",
+    "command": "workbench.action.tasks.build"
+  },
+  {
+    "key": "ctrl+alt+n",
+    "command": "workbench.action.tasks.build"
+  },
+  {
+    "key": "-python.execInTerminal",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "-python.debugInTerminal",
+    "when": "editorTextFocus"
+  }
+]

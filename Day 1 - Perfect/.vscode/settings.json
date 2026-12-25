@@ -1,0 +1,15 @@
+{
+  "python.analysis.typeCheckingMode": "off",
+  "python.analysis.diagnosticMode": "none",
+  "python.analysis.ignore": ["*"],
+  "python.linting.enabled": false,
+  "problems.visibility": false,
+  "editor.renderValidationDecorations": "off",
+  "editor.hover.enabled": false,
+  "editor.lightbulb.enabled": "off",
+  "editor.inlayHints.enabled": "off",
+  "cSpell.enabled": false,
+  "files.exclude": {
+    "**/__pycache__": true
+  }
+}
