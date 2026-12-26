@@ -1,5 +1,5 @@
 import os
-CSV_PATH = "user.csv"
+CSV_PATH = "user.pdf"
 
 def register_user(password: str) -> None:
     with open(CSV_PATH, "r", newline="", encoding="utf-8") as f:
