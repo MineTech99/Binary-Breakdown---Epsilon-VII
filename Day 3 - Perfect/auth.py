@@ -1,17 +1,21 @@
 import csv
 import os
+import cipher
+import main
+
 
 def register_user(username: str, password: str, csv_path: str) -> None:
     with open(csv_path, "a", newline="\n", encoding="utf-8") as f:
         writer = csv.writer(f)
-        writer.writerow([username, password])
+        Key = main.random_xy(5)+3
+        writer.writerow([username, cipher.encrypt(password, Key), Key])
 
 
 def login_user(username: str, password: str, csv_path: str) -> bool:
     with open(csv_path, "r", newline="", encoding="utf-8") as f:
         reader = csv.DictReader(f)
         for row in reader:
-            if row["Username"] == username and row["Password"] == password:
+            if row["Username"] == username and cipher.decrypt(row["Password"], int(row["Key"])) == password:
                 return True
     return False
 

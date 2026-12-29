@@ -1,8 +1,6 @@
 import random
-import csv
 import auth
-import cipher
-
+import os
 
 def random_xy(max):
     return random.randint(0, max - 1)
@@ -36,9 +34,6 @@ def DisplayGrid(Grid, max):
     for Row in range(max):
         for Col in range(max):
             print(Grid[Row][Col], end="  ")
-
-        print()
-
 
 # 3. Play the game
 def PlayGame():
@@ -141,20 +136,8 @@ def PlayGame():
         print("GAME OVER!")
         print("YOU RAN OUT OF MOVES.")
 
-import os
+if __name__ == "__main__":
+    csv_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "users.csv")
+    if auth.authentication(csv_path):
+        PlayGame()
 
-password = []
-# PlayGame()
-
-csv_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "users.csv")
-with open(csv_path, "r", newline="", encoding="utf-8") as f:
-    reader = csv.DictReader(f)
-    for row in reader:
-        password.append(str(cipher.encrypt(row["Password"], int(row["Key"]))))
-with open(csv_path, "w", newline="", encoding="utf-8") as g:
-    reader = csv.DictReader(g)
-    for row in reader:
-        row["Password"] = password[i]
-
-for i in range(len(password)):
-    print(password[i])
