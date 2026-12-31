@@ -8,7 +8,7 @@ As the name suggests. The Code you have been given is of a simple log in and reg
 3. File manipulation toxicity.
 
 ### Incase you screw up big time and destroy everything beyond recovery (that you will).
-There's a #bat file that fixes the files back to the original state.
+There's **fresh_start.bat** file that fixes the files back to the original state.
 Just run it once and you'll be back to screwing things again *differently* this time.
 
 ### Additions
@@ -20,7 +20,6 @@ Add these functionality to the code (when registering):
 ### Optional:
 - Any and all creative additions **on top of working code** are welcome but must be mentioned via one big comment.
 *P.S. It may give you a competitive edge later who knows ;)*
-
 
 **Be Creative and Have Fun!**
 **Good luck!** 

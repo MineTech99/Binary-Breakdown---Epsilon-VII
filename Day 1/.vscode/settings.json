@@ -5,7 +5,7 @@
   "python.linting.enabled": false,
   "problems.visibility": false,
   "editor.renderValidationDecorations": "off",
-  "editor.hover.enabled": false,
+  "editor.hover.enabled": "off",
   "editor.lightbulb.enabled": "off",
   "editor.inlayHints.enabled": "off",
   "cSpell.enabled": false,

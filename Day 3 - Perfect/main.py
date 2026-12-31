@@ -34,6 +34,7 @@ def DisplayGrid(Grid, max):
     for Row in range(max):
         for Col in range(max):
             print(Grid[Row][Col], end="  ")
+        print()
 
 # 3. Play the game
 def PlayGame():

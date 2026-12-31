@@ -8,11 +8,13 @@ def random_xy(max):
 
 # 1. Make Grid
 def Innitialise_grid():
+    # This is where the grid will be created. You will need to implement the logic to create a grid, place the player and treasure, and place obstacles on the grid.
     pass
 
 
 # 2. Display the grid
 def DisplayGrid(Grid, max):
+    print()
     for Row in range(max):
         for Col in range(max):
             print(Grid[Row][Col], end="  ")
@@ -20,6 +22,7 @@ def DisplayGrid(Grid, max):
 
 def Playgame():
     pass
+    # This is where the game logic will go. You will need to implement the game loop, handle player input, and update the grid accordingly.
     Won = False    
     if Won == True:
     
